@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# ChatGPT 검색 노출용 크롤러 (OpenAI 공식 안내 기준)
+User-agent: OAI-SearchBot
+Allow: /
+
+# 검색용이 아닌 학습용 크롤러는 막아 둔다 (검색 노출과는 무관)
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://b01023999633-dot.github.io/sitemap.xml
