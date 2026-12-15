@@ -59,6 +59,7 @@ ul,ol{margin:0;padding:0;list-style:none;}
   display:flex;align-items:center;gap:8px;
 }
 .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--rose);flex:0 0 auto;}
+.brand .b-short{display:none;}
 .nav{
   display:flex;align-items:center;gap:4px;
   overflow-x:auto;-webkit-overflow-scrolling:touch;
@@ -398,6 +399,16 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .gov .btn{min-height:48px;font-size:14.5px;padding:10px 18px;}
 
 /* ── 반응형 ───────────────── */
+@media (max-width:599px){
+  .brand .b-long{display:none;}
+  .brand .b-short{display:inline;}
+  .brand{font-size:15.5px;}
+  .nav-call{padding:9px 12px;font-size:13px;}
+  .page-hero .ph-media::after{
+    background:linear-gradient(180deg, rgba(28,21,15,.42) 0%, rgba(28,21,15,.6) 34%, rgba(28,21,15,.9) 100%);
+  }
+}
+
 @media (min-width:600px){
   .gallery{grid-template-columns:repeat(2,1fr);gap:14px;}
   .who,.curri,.other-links{grid-template-columns:1fr 1fr;}
