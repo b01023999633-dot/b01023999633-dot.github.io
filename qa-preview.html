@@ -6,16 +6,17 @@
 <title>QA 프레임 (임시)</title>
 <style>
   html,body{margin:0;padding:0;background:#8a8a8a;}
-  iframe{display:block;border:0;background:#fff;margin:0 0 12px 0;}
+  .frame{display:block;background:#fff;margin:0 0 14px 0;padding:0;width:max-content;}
+  iframe{display:block;border:0;background:#fff;}
 </style>
 </head>
 <body>
 <!-- 임시 검증용 페이지: 뷰포트별 렌더링 확인 후 삭제 -->
-<iframe src="/" width="390" height="5400" title="home-mobile-390"></iframe>
-<iframe src="/courses/skin.html" width="390" height="4800" title="skin-mobile-390"></iframe>
-<iframe src="/courses/waxing.html" width="390" height="4600" title="waxing-mobile-390"></iframe>
-<iframe src="/" width="1440" height="3400" title="home-desktop-1440"></iframe>
-<iframe src="/courses/skin.html" width="1440" height="2900" title="skin-desktop-1440"></iframe>
-<iframe src="/courses/waxing.html" width="1440" height="2900" title="waxing-desktop-1440"></iframe>
+<div class="frame" role="group" aria-label="home-mobile-390"><iframe src="/" width="390" height="5200" title="home-mobile-390"></iframe></div>
+<div class="frame" role="group" aria-label="skin-mobile-390"><iframe src="/courses/skin.html" width="390" height="4800" title="skin-mobile-390"></iframe></div>
+<div class="frame" role="group" aria-label="waxing-mobile-390"><iframe src="/courses/waxing.html" width="390" height="4600" title="waxing-mobile-390"></iframe></div>
+<div class="frame" role="group" aria-label="home-desktop-1440"><iframe src="/" width="1440" height="3200" title="home-desktop-1440"></iframe></div>
+<div class="frame" role="group" aria-label="skin-desktop-1440"><iframe src="/courses/skin.html" width="1440" height="2700" title="skin-desktop-1440"></iframe></div>
+<div class="frame" role="group" aria-label="waxing-desktop-1440"><iframe src="/courses/waxing.html" width="1440" height="2700" title="waxing-desktop-1440"></iframe></div>
 </body>
 </html>
