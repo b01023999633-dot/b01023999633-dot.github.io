@@ -6,15 +6,13 @@
 <title>QA 프레임 (임시)</title>
 <style>
   html,body{margin:0;padding:0;background:#8a8a8a;}
-  .row{display:flex;align-items:flex-start;gap:0;}
-  iframe{display:block;border:0;background:#fff;}
+  iframe{display:block;border:0;background:#fff;margin:0 0 24px 0;width:390px;}
 </style>
 </head>
 <body>
-<!-- 임시 검증용 페이지: 뷰포트별 렌더링 확인 후 삭제 -->
-<div class="row">
-  <iframe id="m" src="/" width="390" height="5800" title="mobile-390"></iframe>
-  <iframe id="d" src="/" width="1440" height="3800" title="desktop-1440"></iframe>
-</div>
+<!-- 임시 검증용 페이지: 390px 뷰포트 렌더링 확인 후 삭제 -->
+<iframe src="/" height="5400" title="home-390"></iframe>
+<iframe src="/courses/skin.html" height="4700" title="skin-390"></iframe>
+<iframe src="/courses/waxing.html" height="4600" title="waxing-390"></iframe>
 </body>
 </html>
