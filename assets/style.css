@@ -398,6 +398,69 @@ ul,ol{margin:0;padding:0;list-style:none;}
 .gov{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}
 .gov .btn{min-height:48px;font-size:14.5px;padding:10px 18px;}
 
+/* ── 고용24 개강 일정 표 (2026-12-22 추가) ───── */
+.sched-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:6px 18px 12px;box-shadow:var(--shadow);
+}
+.sched{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;}
+.sched thead th{
+  text-align:left;font-size:12px;letter-spacing:.04em;color:var(--ink-soft);font-weight:700;
+  padding:12px 8px;border-bottom:1px solid var(--line);white-space:nowrap;
+}
+.sched tbody th,.sched tbody td{
+  padding:13px 8px;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.55;
+  vertical-align:top;text-align:left;
+}
+.sched tbody tr:last-child th,.sched tbody tr:last-child td{border-bottom:none;}
+.sched tbody th{font-weight:800;font-size:14px;min-width:132px;}
+.sched .sched-sub{display:block;font-size:12px;font-weight:600;color:var(--ink-soft);margin-top:2px;line-height:1.5;}
+.sched .sched-tag{
+  display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent-dark);
+  background:var(--accent-soft);border-radius:999px;padding:1px 8px;margin-left:2px;white-space:nowrap;
+}
+.sched .st,.sched-item .st{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap;}
+.sched .st--open,.sched-item .st--open{background:#e3f1e7;color:#2f6a43;}
+.sched .st--closed,.sched-item .st--closed{background:#eee7de;color:#6f6357;}
+.sched-link{
+  display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;
+  color:var(--accent-dark);border-bottom:1px solid #d8c9b6;white-space:nowrap;
+}
+.sched-link::after{content:"↗";font-size:12px;}
+.sched-note{margin-top:14px;font-size:13px;color:var(--ink-soft);line-height:1.75;}
+.sched-note strong{color:var(--accent-dark);}
+.sched-note p + p{margin-top:6px;}
+
+/* 상세 페이지용 일정 카드 */
+.sched-cards{display:grid;gap:14px;}
+.sched-item{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;}
+.sched-item h3{
+  margin:0;font-size:17px;line-height:1.45;letter-spacing:-.02em;font-weight:800;
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+}
+.sched-item .sched-sub{display:block;font-size:12.5px;color:var(--ink-soft);font-weight:600;margin-top:3px;}
+.sched-dl{margin:10px 0 0;display:grid;}
+.sched-dl div{display:flex;gap:12px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--line);}
+.sched-dl div:last-child{border-bottom:none;}
+.sched-dl dt{flex:0 0 98px;color:var(--ink-soft);font-size:13px;font-weight:700;padding-top:1px;}
+.sched-dl dd{margin:0;flex:1 1 auto;min-width:0;}
+.sched-item .sched-link{margin-top:12px;}
+.sched-cards--stack{grid-template-columns:1fr;}
+
+@media (max-width:719px){
+  .sched-card{padding:6px 14px 10px;}
+  .sched thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+  .sched,.sched tbody,.sched tr,.sched th,.sched td{display:block;width:100%;}
+  .sched tbody tr{padding:14px 0;border-bottom:1px solid var(--line);}
+  .sched tbody tr:last-child{border-bottom:none;}
+  .sched tbody th{border:none;padding:0 0 6px;font-size:15.5px;min-width:0;}
+  .sched tbody td{border:none;padding:3px 0;display:flex;gap:10px;align-items:flex-start;}
+  .sched tbody td::before{
+    content:attr(data-label);flex:0 0 84px;font-size:12px;font-weight:700;color:var(--ink-soft);padding-top:1px;
+  }
+  .sched tbody td .sv{flex:1 1 auto;min-width:0;}
+}
+
 /* ── 반응형 ───────────────── */
 @media (max-width:599px){
   .brand .b-long{display:none;}
